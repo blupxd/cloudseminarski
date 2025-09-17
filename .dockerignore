@@ -1,0 +1,15 @@
+# Dependencies
+node_modules
+
+# Build output
+.next
+dist
+out
+build
+
+# Env files
+.env
+.env.*
+
+# Logs
+*.log
